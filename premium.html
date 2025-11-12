@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/assets/apribet_40_40_light.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="premium.css">
+    <title>ApriBet Premium Plans</title>
+</head>
+<body>
+    <div class="page">
+        <header class="hero">
+            <nav class="top-nav container">
+                <a class="brand" href="index.html">
+                    <img src="assets/name_sportpred_transbg.png" alt="ApriBet home">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html#picks">Picks</a></li>
+                    <li><a href="index.html#insights">Insights</a></li>
+                    <li><a href="index.html#tools">Tools</a></li>
+                    <li><a href="index.html#faq">FAQ</a></li>
+                </ul>
+                <a class="nav-premium active" href="premium.html">Premium</a>
+                <a class="nav-cta" href="index.html#picks">Join Free</a>
+            </nav>
+            <div class="hero-body container premium-hero">
+                <div class="hero-copy">
+                    <span class="tag">Membership</span>
+                    <h1>Unlock smarter soccer betting tiers</h1>
+                    <p>Choose the plan that fits your edge. Level up from basic API-powered picks to full ApriBet Pro insights with custom AI forecasting.</p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#plans">Compare Plans</a>
+                        <a class="btn ghost" href="index.html#tools">Try EV Calculator</a>
+                    </div>
+                </div>
+                <aside class="hero-card premium-highlight">
+                    <header>
+                        <span class="badge live">EARLY ADOPTER</span>
+                        <p class="hero-card-league">Special Launch</p>
+                        <h2>Save 33% annually</h2>
+                    </header>
+                    <div class="hero-card-body">
+                        <p class="edge-label">ApriBet Pro</p>
+                        <p class="edge-value">$79.99<span class="edge-note"> / year</span></p>
+                        <p class="note">Get the full AI prediction suite, unlimited cards, and ad-free dashboards while locking lifetime pricing as an early supporter.</p>
+                        <a class="btn secondary" href="#plans">Secure Annual Plan</a>
+                    </div>
+                </aside>
+            </div>
+        </header>
+
+        <main>
+            <section id="plans" class="section container premium-plans">
+                <header class="section-header">
+                    <h2>Membership options</h2>
+                    <p>Start free to explore daily soccer insight, or upgrade to Pro for custom AI models, unlimited matches, and an ad-free experience.</p>
+                </header>
+                <div class="plan-grid">
+                    <article class="plan-card">
+                        <header>
+                            <span class="plan-tier">Free</span>
+                            <p class="plan-price">$0<span>/ month</span></p>
+                            <p class="plan-subtitle">Great for trying ApriBet&rsquo;s core API-powered picks.</p>
+                        </header>
+                        <ul class="plan-features">
+                            <li>✅ Access to basic game predictions (powered by API data only)</li>
+                            <li>✅ Win/loss probabilities for 3–5 top matches per day</li>
+                            <li>✅ Basic team stats (recent form, goals scored, etc.)</li>
+                            <li>✅ Supported by advertisements</li>
+                        </ul>
+                        <a class="btn tertiary" href="index.html#picks">Stay on Free Plan</a>
+                    </article>
+                    <article class="plan-card pro">
+                        <header>
+                            <span class="plan-tier">Pro</span>
+                            <p class="plan-price">$9.99<span>/ month</span></p>
+                            <p class="plan-alt-price">or $79.99 / year</p>
+                            <p class="plan-subtitle">Generate revenue and reward serious bettors with full-stack predictions.</p>
+                        </header>
+                        <ul class="plan-features">
+                            <li>🔥 Custom AI/logic predictions blending stats, trends, and probabilities</li>
+                            <li>📊 Unlimited match predictions (no daily cap)</li>
+                            <li>📈 Confidence scores (e.g., “Team A 78% chance to win”)</li>
+                            <li>💬 Early access to major event breakdowns</li>
+                            <li>🚫 100% ad-free dashboards</li>
+                            <li>💾 Save favorite predictions and teams</li>
+                        </ul>
+                        <a class="btn primary" href="mailto:support@apribet.com?subject=ApriBet%20Pro%20Signup">Upgrade to Pro</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-content">
+                <div>
+                    <img src="assets/apribet_40_40_light.png" alt="ApriBet mark">
+                    <p>Data-driven soccer betting intelligence. Tailor picks to your bankroll and risk tolerance.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="index.html#faq">FAQ</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <p class="footer-note">&copy; <span id="year"></span> ApriBet. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+

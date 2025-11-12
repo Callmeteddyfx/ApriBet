@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/assets/apribet_40_40_light.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>ApriBet</title>
+</head>
+<body>
+    <div class="page">
+        <header class="hero">
+            <nav class="top-nav container">
+                <a class="brand" href="#">
+                    <img src="assets/name_sportpred_transbg.png" alt="ApriBet home">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#picks">Picks</a></li>
+                    <li><a href="#insights">Insights</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <a class="nav-premium" href="premium.html">Premium</a>
+                <button class="nav-cta">Join Free</button>
+            </nav>
+            <div class="hero-body container">
+                <div class="hero-copy">
+                    <span class="tag">Soccer Prediction Engine</span>
+                    <h1>Sharper soccer picks with ApriBet Edge</h1>
+                    <p>Leverage live odds, proprietary models, and closing line value signals to place smarter soccer bets in seconds.</p>
+                    <div class="hero-actions">
+                        <button class="btn primary">View Today&rsquo;s Card</button>
+                        <button class="btn ghost">Set Alerts</button>
+                    </div>
+                    <dl class="hero-metrics">
+                        <div>
+                            <dt>Last 30 Days ROI</dt>
+                            <dd>+12.4%</dd>
+                        </div>
+                        <div>
+                            <dt>Win Probability Accuracy</dt>
+                            <dd>63.2%</dd>
+                        </div>
+                        <div>
+                            <dt>Subscribers</dt>
+                            <dd>6,920</dd>
+                        </div>
+                    </dl>
+                </div>
+                <aside class="hero-card">
+                    <header>
+                        <span class="badge live">LIVE EDGE</span>
+                        <p class="hero-card-league">Premier League</p>
+                        <h2>Arsenal vs Chelsea</h2>
+                    </header>
+                    <div class="hero-card-body">
+                        <p class="edge-label">Model Edge</p>
+                        <p class="edge-value">+6.2%</p>
+                        <div class="bar">
+                            <div class="fill" style="width: 68%;"></div>
+                        </div>
+                        <ul class="hero-card-list">
+                            <li><span>Model Win Probability</span><span>68%</span></li>
+                            <li><span>Implied Probability</span><span>61.8%</span></li>
+                            <li><span>Available Odds</span><span>1.62</span></li>
+                        </ul>
+                        <button class="btn secondary">Bet Arsenal ML</button>
+                    </div>
+                </aside>
+            </div>
+        </header>
+
+        <main>
+            <section id="picks" class="section picks container">
+                <header class="section-header">
+                    <h2>Today&rsquo;s Soccer Picks</h2>
+                    <p>Curated by the ApriBet model. Updated every hour with confidence signals and projected edges.</p>
+                </header>
+                <div id="prediction-grid" class="prediction-grid"></div>
+            </section>
+
+            <section id="insights" class="section insights">
+                <div class="container insights-grid">
+                    <article class="insight-card">
+                        <h3>High-Confidence Plays</h3>
+                        <p>We only flag matches when the edge is 4% or greater over the market implied probability. Each play includes staking guidance based on Kelly Criterion.</p>
+                        <ul class="insight-list">
+                            <li><strong>57%</strong> of cards offer High confidence</li>
+                            <li><strong>2.3x</strong> average expected value on orange picks</li>
+                            <li><strong>+18u</strong> season-to-date Premier League performance</li>
+                        </ul>
+                    </article>
+                    <article class="insight-card">
+                        <h3>Movement Tracker</h3>
+                        <p>Monitor how lines shift across major books. Stay ahead of steam moves with automated alerts when our model and market diverge.</p>
+                        <ul class="insight-list">
+                            <li>Instant CLV alerts</li>
+                            <li>Custom bankroll filters</li>
+                            <li>Historical odds database</li>
+                        </ul>
+                    </article>
+                    <article class="insight-card">
+                        <h3>Bet Smarter, Not Harder</h3>
+                        <p>Set staking discipline with our exposure tools and follow only the matches that hit your thresholds.</p>
+                        <ul class="insight-list">
+                            <li>Stake sizing recommendations</li>
+                            <li>Live injury reports</li>
+                            <li>Community picks breakdown</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section id="tools" class="section tools container">
+                <header class="section-header">
+                    <h2>Expected Value Calculator</h2>
+                    <p>Plug in the odds, your stake, and our model probability to see the potential edge instantly.</p>
+                </header>
+                <div class="calculator">
+                    <form id="ev-form" class="calculator-form">
+                        <label>
+                            Probability (our model)
+                            <input id="probability" type="number" min="1" max="99" value="65" required>
+                            <span class="hint">Enter the win probability (in %) predicted by our model</span>
+                        </label>
+                        <label>
+                            Decimal Odds
+                            <input id="decimalOdds" type="number" step="0.01" min="1.01" value="1.70" required>
+                            <span class="hint">Use decimal format (e.g. 1.70 instead of -143)</span>
+                        </label>
+                        <label>
+                            Stake (units)
+                            <input id="stake" type="number" step="0.1" min="0.1" value="1" required>
+                        </label>
+                    </form>
+                    <div id="ev-result" class="calculator-result">
+                        <p>Fill out the fields to see your expected value.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="faq" class="section faq container">
+                <header class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>How ApriBet applies data to give you an edge on soccer markets.</p>
+                </header>
+                <div class="faq-grid">
+                    <article class="faq-card">
+                        <h3>What leagues are included?</h3>
+                        <p>We currently model top European leagues plus MLS. More competitions launch soon, including South American tournaments.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>How often are picks updated?</h3>
+                        <p>We refresh projections every 15 minutes and whenever significant news drops, like lineup confirmations or injuries.</p>
+                    </article>
+                    <article class="faq-card">
+                        <h3>Can I sync to my sportsbook?</h3>
+                        <p>Yes, connect Bet365, FanDuel, and more to auto-import odds and track performance in real-time.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-content">
+                <div>
+                    <img src="assets/apribet_40_40_light.png" alt="ApriBet mark">
+                    <p>Data-driven soccer betting intelligence. Tailor picks to your bankroll and risk tolerance.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <p class="footer-note">&copy; <span id="year"></span> ApriBet. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const picks = [
+            {
+                league: 'Premier League',
+                match: 'Liverpool vs Tottenham',
+                kickoff: 'Today · 19:30',
+                market: 'Liverpool -1.0 (+100)',
+                modelProbability: 0.61,
+                impliedProbability: 0.50,
+                confidence: 'High',
+                edgeNote: 'Tottenham missing two starting defenders; high pressing edge.',
+                stake: '1.4u (40% Kelly)'
+            },
+            {
+                league: 'La Liga',
+                match: 'Real Madrid vs Girona',
+                kickoff: 'Today · 21:00',
+                market: 'Over 2.5 (-120)',
+                modelProbability: 0.64,
+                impliedProbability: 0.54,
+                confidence: 'Medium',
+                edgeNote: 'Model loves Girona&rsquo;s transition pace; expecting high shot volume.',
+                stake: '0.9u (25% Kelly)'
+            },
+            {
+                league: 'Serie A',
+                match: 'Inter Milan vs Napoli',
+                kickoff: 'Tomorrow · 18:45',
+                market: 'Inter Moneyline (-135)',
+                modelProbability: 0.58,
+                impliedProbability: 0.57,
+                confidence: 'Medium',
+                edgeNote: 'Slight value on Inter with fresh legs and higher xG differential.',
+                stake: '0.6u (18% Kelly)'
+            },
+            {
+                league: 'MLS',
+                match: 'LAFC vs Seattle Sounders',
+                kickoff: 'Tomorrow · 22:00',
+                market: 'Both Teams To Score (-110)',
+                modelProbability: 0.60,
+                impliedProbability: 0.52,
+                confidence: 'High',
+                edgeNote: 'Both squads averaging 1.9 xG over last five matches.',
+                stake: '1.1u (32% Kelly)'
+            },
+            {
+                league: 'Bundesliga',
+                match: 'Bayern Munich vs Dortmund',
+                kickoff: 'Saturday · 17:30',
+                market: 'Dortmund +1.5 (-115)',
+                modelProbability: 0.59,
+                impliedProbability: 0.53,
+                confidence: 'Medium',
+                edgeNote: 'Market overcorrecting for recent Bayern wins; edge on the spread.',
+                stake: '0.8u (23% Kelly)'
+            },
+            {
+                league: 'Ligue 1',
+                match: 'PSG vs Lyon',
+                kickoff: 'Sunday · 20:45',
+                market: 'PSG Clean Sheet (+140)',
+                modelProbability: 0.43,
+                impliedProbability: 0.42,
+                confidence: 'Low',
+                edgeNote: 'Small edge due to Lyon&rsquo;s attacking struggles; consider parlay.',
+                stake: '0.3u (10% Kelly)'
+            }
+        ];
+
+        const predictionGrid = document.getElementById('prediction-grid');
+
+        const confidenceClass = (confidence) => confidence.toLowerCase();
+
+        const probabilityBar = (modelProbability) => {
+            const percentage = Math.round(modelProbability * 100);
+            return `
+                <div class="probability-bar">
+                    <div class="probability-fill" style="width: ${percentage}%"></div>
+                </div>
+                <span class="probability-value">${percentage}% model</span>
+            `;
+        };
+
+        picks.forEach((pick) => {
+            const edge = ((pick.modelProbability - pick.impliedProbability) * 100).toFixed(1);
+            const card = document.createElement('article');
+            card.className = 'prediction-card';
+            card.innerHTML = `
+                <header class="prediction-header">
+                    <span class="league">${pick.league}</span>
+                    <span class="badge ${confidenceClass(pick.confidence)}">${pick.confidence}</span>
+                </header>
+                <h3>${pick.match}</h3>
+                <p class="market">${pick.market}</p>
+                <p class="kickoff">${pick.kickoff}</p>
+                <div class="edge">
+                    <span class="edge-label">Edge</span>
+                    <span class="edge-value">${edge > 0 ? '+' : ''}${edge}%</span>
+                </div>
+                <div class="probability">
+                    ${probabilityBar(pick.modelProbability)}
+                </div>
+                <p class="note">${pick.edgeNote}</p>
+               <div class="card-footer">
+                    <span class="stake">${pick.stake}</span>
+                    <button class="btn tertiary">Track Play</button>
+                </div>
+            `;
+            predictionGrid.appendChild(card);
+        });
+
+        const probabilityInput = document.getElementById('probability');
+        const oddsInput = document.getElementById('decimalOdds');
+        const stakeInput = document.getElementById('stake');
+        const result = document.getElementById('ev-result');
+
+        function renderEV() {
+            const probability = Number(probabilityInput.value) / 100;
+            const odds = Number(oddsInput.value);
+            const stake = Number(stakeInput.value);
+
+            if (probability <= 0 || probability >= 1 || odds <= 1 || stake <= 0 || Number.isNaN(probability) || Number.isNaN(odds) || Number.isNaN(stake)) {
+                result.innerHTML = '<p>Please enter valid numbers to calculate expected value.</p>';
+                return;
+            }
+
+            const expectedReturn = probability * odds * stake - (1 - probability) * stake;
+            const breakEvenProbability = 1 / odds;
+            const edge = probability - breakEvenProbability;
+
+            result.innerHTML = `
+                <h3>Expected Value</h3>
+                <p><strong>${expectedReturn.toFixed(2)} units</strong> per bet on average.</p>
+                <ul>
+                    <li>Break-even probability: ${(breakEvenProbability * 100).toFixed(1)}%</li>
+                    <li>Model edge: ${(edge * 100).toFixed(1)}%</li>
+                    <li>Return on stake: ${(expectedReturn / stake * 100).toFixed(1)}%</li>
+                </ul>
+                <p class="ev-tip">${edge > 0 ? 'Positive expected value &ndash; this aligns with our model.' : 'Negative expected value &ndash; reconsider staking or odds.'}</p>
+            `;
+        }
+
+        ['input', 'change'].forEach((eventType) => {
+            probabilityInput.addEventListener(eventType, renderEV);
+            oddsInput.addEventListener(eventType, renderEV);
+            stakeInput.addEventListener(eventType, renderEV);
+        });
+
+        renderEV();
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
